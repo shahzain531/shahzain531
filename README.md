@@ -1,4 +1,4 @@
-
+![GitHub Banner](banner.png)
 # Hi, I'm Shahzain Salman 👋
 
 ### Python Developer | AI & Machine Learning Enthusiast
