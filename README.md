@@ -31,6 +31,14 @@ I'm a passionate student and aspiring AI Engineer interested in building practic
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+## 🎯 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Python Development
+- Generative AI and LLMs
+  
 ### 💻 Featured Projects
 
 **1. Profit Predictor**
